@@ -1,0 +1,12 @@
+{
+  "name": "local-pulse-dashboard",
+  "version": "1.0.0",
+  "description": "Customizable local weather, traffic map, separate events map, news, and Fire & EMS radio scanner dashboard with a zero-dependency CORS-safe feed proxy.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
